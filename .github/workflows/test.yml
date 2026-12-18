@@ -3,13 +3,26 @@ on:
   push:
   pull_request:
 jobs:
-  install:
+  formulas:
     strategy:
+      fail-fast: false
       matrix:
-        os: [macos-latest, ubuntu-latest]
+        include:
+          - os: macos-latest
+            formulas: vibetop toolwall unsni
+          - os: ubuntu-latest
+            formulas: vibetop toolwall unsni egresswall
     runs-on: ${{ matrix.os }}
     steps:
       - uses: Homebrew/actions/setup-homebrew@main
-      - run: brew install yusufdrymz/tap/vibetop
-      - run: brew test yusufdrymz/tap/vibetop
-      - run: vibetop --version
+      - run: |
+          for f in ${{ matrix.formulas }}; do
+            brew install "yusufdrymz/tap/$f"
+            brew test "yusufdrymz/tap/$f"
+          done
+  cask:
+    runs-on: macos-latest
+    steps:
+      - uses: Homebrew/actions/setup-homebrew@main
+      - run: brew install --cask yusufdrymz/tap/devdust
+      - run: test -d /Applications/DevDust.app && devdust --help
