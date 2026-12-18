@@ -9,7 +9,7 @@ jobs:
         os: [macos-latest, ubuntu-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: Homebrew/actions/setup-homebrew@master
+      - uses: Homebrew/actions/setup-homebrew@main
       - run: brew install yusufdrymz/tap/vibetop
       - run: brew test yusufdrymz/tap/vibetop
       - run: vibetop --version
