@@ -1,5 +1,5 @@
 class Egresswall < Formula
-  desc "egresswall"
+  desc "Learn-then-enforce domain egress firewall for Linux servers"
   homepage "https://github.com/YusufDrymz/egresswall"
   version "0.3.0"
   license "MIT"
