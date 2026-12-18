@@ -1,28 +1,28 @@
 class Vibetop < Formula
   desc "htop for your AI coding agents"
   homepage "https://github.com/YusufDrymz/vibetop"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/YusufDrymz/vibetop/releases/download/v0.1.1/vibetop_0.1.1_darwin_arm64.tar.gz"
-      sha256 "223e523a5a73d5541e86635ee364263b0632f05d0977eb2ae42baebec98fbda0"
+      url "https://github.com/YusufDrymz/vibetop/releases/download/v0.2.0/vibetop_0.2.0_darwin_arm64.tar.gz"
+      sha256 "1c81fc0b9226689bcaaaf614454b6f8a67ed16cbdd63b633d374c61724f51f91"
     end
     on_intel do
-      url "https://github.com/YusufDrymz/vibetop/releases/download/v0.1.1/vibetop_0.1.1_darwin_amd64.tar.gz"
-      sha256 "af86afc805796fbf29db7b5e86f2818798915cadd482843ac1a6b7995aab79a2"
+      url "https://github.com/YusufDrymz/vibetop/releases/download/v0.2.0/vibetop_0.2.0_darwin_amd64.tar.gz"
+      sha256 "03ad66018e33d6e42d13ab38536a4273af96fbdce956cdcad6b2f8dbf50b263d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/YusufDrymz/vibetop/releases/download/v0.1.1/vibetop_0.1.1_linux_arm64.tar.gz"
-      sha256 "97d4161df5c35f66b383c87cd1ff9d7626ead74b20461054b3cc0bb855c607e0"
+      url "https://github.com/YusufDrymz/vibetop/releases/download/v0.2.0/vibetop_0.2.0_linux_arm64.tar.gz"
+      sha256 "b2f3beca6ce425e1783ddba1deb4de1f9834a5603619188018bae01bc6e84c20"
     end
     on_intel do
-      url "https://github.com/YusufDrymz/vibetop/releases/download/v0.1.1/vibetop_0.1.1_linux_amd64.tar.gz"
-      sha256 "a8f1ebdb65b2943f57cc8f371d42fe0c10b0ab50f31b53ade43274f16d92ccdf"
+      url "https://github.com/YusufDrymz/vibetop/releases/download/v0.2.0/vibetop_0.2.0_linux_amd64.tar.gz"
+      sha256 "27c4ddb88cc7c5730bc794483b4b260e2bdfec525a2db12dcdf7602162967876"
     end
   end
 
